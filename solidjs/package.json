@@ -16,16 +16,16 @@
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/postcss": "4.3.5",
-    "@testing-library/jest-dom": "^7.0.1",
-    "autoprefixer": "^10.6.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "autoprefixer": "^10.7.0",
     "jsdom": "^31.0.1",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "postcss": "^8.5.33",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   },
   "dependencies": {
     "@solidjs/web": "^2.0.3",
